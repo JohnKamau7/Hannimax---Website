@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px 40px;
+  background-color: #1f2a44;
+}
+
+nav ul{
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.logo{
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.hero{
+  height: 90vh;
+  background-image: url("images/Final.jpeg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
